@@ -1,6 +1,7 @@
 # Properties
 
 ![Properties panel preview](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/pp.webp?raw=true)
+![Properties reference image](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/propreference.webp?raw=true)
 
 ## - Use original DooM Settings
 
