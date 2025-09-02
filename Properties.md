@@ -1,3 +1,5 @@
+![Where to add](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/wheretoadd.webp?raw=true)
+
 ![Properties panel preview](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/pp.webp?raw=true)
 
 ## - Use original DooM Settings
