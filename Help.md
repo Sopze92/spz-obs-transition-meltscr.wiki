@@ -1,5 +1,7 @@
 # Properties
 
+![Properties panel preview](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/pp.webp?raw=true)
+
 ## - Use original DooM Settings
 
 When **ON**, all properties are ignored and exact DooM settings will be used instead.
