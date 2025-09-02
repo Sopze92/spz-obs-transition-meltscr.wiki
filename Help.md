@@ -1,7 +1,6 @@
 # Properties
 
 ![Properties panel preview](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/pp.webp?raw=true)
-![Properties reference image](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/propreference.webp?raw=true)
 
 ## - Use original DooM Settings
 
@@ -46,6 +45,8 @@ Hard swap of audio streams at the specified **Swap point** along the transition 
 Note that the point when screen stops melting (all slices reached their offsets) and it starts moving like a whole is exactly when progress reaches **Factor**'s value
 ### Mute until finish
 Simply mute all audio until the transition ends
+
+![Properties reference image](https://github.com/Sopze92/spz-obs-transition-meltscr/blob/main/.github/resources/propreference.webp?raw=true)
 
 # Other Info
 Fixed Tables will be forced to regenerate upon changing any property that the Table depends on, which includes everything but **Direction** and **Audio transition**
